@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">WA Bug</string>
+    <string name="accessibility_desc">Otomatis klik tombol kirim pesan</string>
+</resources>
